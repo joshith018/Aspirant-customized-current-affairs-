@@ -1,7 +1,6 @@
 {
-"updated": "2026-12-20T20:39:48.779480+00:00",
+"updated": "2026-12-21T00:19:07.815168+00:00",
 "seen": [
-"n-4a48bb9d03",
 "n-4a4a0c6a68",
 "n-4a52518fce",
 "n-4a5fe1b0f8",
@@ -2920,6 +2919,7 @@
 "n-d0704e152f",
 "n-d076f7da08",
 "n-d078243c72",
+"n-d07ff5cfbc",
 "n-d0a7535867",
 "n-d0ac0fc295",
 "n-d0b0228a02",
@@ -4436,6 +4436,22 @@
 "ai": false
 },
 {
+"id": "n-39989cebda",
+"date": "2026-12-20",
+"ts": "2026-12-20T16:59:35+00:00",
+"cat": "National / Polity",
+"title": "Demographic fears shared priority of Hindu, Christian nationalists in India, U.S.",
+"sum": "While at Mumbai conference, Amit Shah called for three Ds, Detect, Delete, Deport, at the TPUSA Phoenix conference, U.S. Secretary of War Pete Hegseth suggested a four-B prescription: Bible, Babies, Border, Bullet",
+"bg": [],
+"rel": [],
+"ex": [],
+"mcq": [],
+"src": "The Hindu – National",
+"link": "https://www.thehindu.com/news/national/demographic-fears-shared-priority-of-hindu-christian-nationalists-in-india-us/article71838911.ece",
+"enriched": false,
+"ai": false
+},
+{
 "id": "n-e575efe7d1",
 "date": "2026-12-20",
 "ts": "2026-12-20T16:59:30+00:00",
@@ -4656,6 +4672,22 @@
 "mcq": [],
 "src": "The Hindu – Andhra Pradesh",
 "link": "https://www.thehindu.com/news/national/andhra-pradesh/serve-society-with-gratitude-compassion-niti-aayog-member-to-aiims-graduates/article71838470.ece",
+"enriched": false,
+"ai": false
+},
+{
+"id": "n-d07ff5cfbc",
+"date": "2026-12-20",
+"ts": "2026-12-20T15:59:10+00:00",
+"cat": "National / Polity",
+"title": "Supreme Court To Hear Tomorrow Unmarried Woman's Plea To Terminate 31-Week Pregnancy From Consensual... - LawBeat",
+"sum": "Supreme Court To Hear Tomorrow Unmarried Woman's Plea To Terminate 31-Week Pregnancy From Consensual... - LawBeat",
+"bg": [],
+"rel": [],
+"ex": [],
+"mcq": [],
+"src": "Google News – India policy",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSVFpc1ZqUGF4NzBCejJLS3BGRVFHclRaVk9FOTZvajBSQ3ZGZjBGQ2F3emk5Q2liVTJoREJBVnItOUFLY0FDeExJTzlVclY4LWFwSzJPc19PcG85bDhEREl6YTVmTzM1R3EyeXN5V2Ftal9YT3hTbkdMZENOVDhWTExOTXNyQ2M5czJPWlRoUFhJWmYteG5Nb1RINm1JUGZRdUFqSE54X1dOQzhNT0RPUWJQczd1RFR5TVNCZEI0bVoyYjdDRGYwcm11NXBydzFwWWJsRThMdXdyS1JNM2F4WDRsTjBFUdIB6wFBVV95cUxOZnBPTlpFM2YtdU9LTlUwRUZyR0Q0alhBS3FydV9JVnN6c2VOS193UDdrdlpCaWc0NG1nRVdUMmtsQzYydDg1VllIZVRvMTNZemVuNXNPRklPaDQyMVYzZjZOQ3owYm5UUi00QTktYXRkNUU2ZUg4N1pldTlWZHlSX1FOSk00X1ZJRjUxWWJuV3M5OF9sdTVLNEo4bHhZYy1zLXlyWE05eWNxVUZuZkVHbElmaEtDSTFXT0xyaDB2V2d1SDNXdXlaa0tuWnZpcHlFRFRZWE1wSkc3bXdUWmIyNVFza201aWhqa0Yw?oc=5",
 "enriched": false,
 "ai": false
 },
